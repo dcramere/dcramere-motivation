@@ -1,0 +1,2852 @@
+[
+  {
+    "id": "sample-value-furnishings-platform-bed-frame-1",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Platform Bed Frame - Sample Value Furnishings",
+    "category": "beds",
+    "subcategory": "Platform Bed Frame",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 175,
+    "currency": "USD",
+    "sizes": [
+      "Twin",
+      "Full",
+      "Queen",
+      "King"
+    ],
+    "colors": [
+      "Black",
+      "Walnut",
+      "Oak"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Platform Bed Frame in the modern/minimalist style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "beds",
+      "seed": 1
+    }
+  },
+  {
+    "id": "sample-home-co-platform-bed-frame-2",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Platform Bed Frame - Sample Home Co.",
+    "category": "beds",
+    "subcategory": "Platform Bed Frame",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 260,
+    "currency": "USD",
+    "sizes": [
+      "Twin",
+      "Full",
+      "Queen",
+      "King"
+    ],
+    "colors": [
+      "Walnut",
+      "Oak",
+      "Grey",
+      "Navy"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Platform Bed Frame in the modern/minimalist style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "beds",
+      "seed": 2
+    }
+  },
+  {
+    "id": "sample-modern-living-platform-bed-frame-3",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Platform Bed Frame - Sample Modern Living",
+    "category": "beds",
+    "subcategory": "Platform Bed Frame",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 433,
+    "currency": "USD",
+    "sizes": [
+      "Twin",
+      "Full",
+      "Queen",
+      "King"
+    ],
+    "colors": [
+      "Oak",
+      "Grey"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Platform Bed Frame in the modern/minimalist style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "beds",
+      "seed": 3
+    }
+  },
+  {
+    "id": "sample-value-furnishings-upholstered-bed-frame-4",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Upholstered Bed Frame - Sample Value Furnishings",
+    "category": "beds",
+    "subcategory": "Upholstered Bed Frame",
+    "style": [
+      "classic",
+      "coastal"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 257,
+    "currency": "USD",
+    "sizes": [
+      "Full",
+      "Queen",
+      "King"
+    ],
+    "colors": [
+      "Grey",
+      "Navy",
+      "Sage"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Upholstered Bed Frame in the classic/coastal style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "beds",
+      "seed": 4
+    }
+  },
+  {
+    "id": "sample-home-co-upholstered-bed-frame-5",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Upholstered Bed Frame - Sample Home Co.",
+    "category": "beds",
+    "subcategory": "Upholstered Bed Frame",
+    "style": [
+      "classic",
+      "coastal"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 313,
+    "currency": "USD",
+    "sizes": [
+      "Full",
+      "Queen",
+      "King"
+    ],
+    "colors": [
+      "Navy",
+      "Sage",
+      "White",
+      "Black"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Upholstered Bed Frame in the classic/coastal style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "beds",
+      "seed": 5
+    }
+  },
+  {
+    "id": "sample-modern-living-upholstered-bed-frame-6",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Upholstered Bed Frame - Sample Modern Living",
+    "category": "beds",
+    "subcategory": "Upholstered Bed Frame",
+    "style": [
+      "classic",
+      "coastal"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 522,
+    "currency": "USD",
+    "sizes": [
+      "Full",
+      "Queen",
+      "King"
+    ],
+    "colors": [
+      "Sage",
+      "White"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Upholstered Bed Frame in the classic/coastal style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "beds",
+      "seed": 6
+    }
+  },
+  {
+    "id": "sample-value-furnishings-storage-bed-frame-7",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Storage Bed Frame - Sample Value Furnishings",
+    "category": "beds",
+    "subcategory": "Storage Bed Frame",
+    "style": [
+      "modern",
+      "industrial"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 294,
+    "currency": "USD",
+    "sizes": [
+      "Queen",
+      "King"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Walnut"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Storage Bed Frame in the modern/industrial style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "beds",
+      "seed": 7
+    }
+  },
+  {
+    "id": "sample-home-co-storage-bed-frame-8",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Storage Bed Frame - Sample Home Co.",
+    "category": "beds",
+    "subcategory": "Storage Bed Frame",
+    "style": [
+      "modern",
+      "industrial"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 437,
+    "currency": "USD",
+    "sizes": [
+      "Queen",
+      "King"
+    ],
+    "colors": [
+      "Black",
+      "Walnut",
+      "Oak",
+      "Grey"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Storage Bed Frame in the modern/industrial style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "beds",
+      "seed": 8
+    }
+  },
+  {
+    "id": "sample-modern-living-storage-bed-frame-9",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Storage Bed Frame - Sample Modern Living",
+    "category": "beds",
+    "subcategory": "Storage Bed Frame",
+    "style": [
+      "modern",
+      "industrial"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 726,
+    "currency": "USD",
+    "sizes": [
+      "Queen",
+      "King"
+    ],
+    "colors": [
+      "Walnut",
+      "Oak"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Storage Bed Frame in the modern/industrial style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "beds",
+      "seed": 9
+    }
+  },
+  {
+    "id": "sample-value-furnishings-canopy-bed-frame-10",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Canopy Bed Frame - Sample Value Furnishings",
+    "category": "beds",
+    "subcategory": "Canopy Bed Frame",
+    "style": [
+      "classic",
+      "rustic"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 335,
+    "currency": "USD",
+    "sizes": [
+      "Queen",
+      "King"
+    ],
+    "colors": [
+      "Oak",
+      "Grey",
+      "Navy"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Canopy Bed Frame in the classic/rustic style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "beds",
+      "seed": 10
+    }
+  },
+  {
+    "id": "sample-home-co-canopy-bed-frame-11",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Canopy Bed Frame - Sample Home Co.",
+    "category": "beds",
+    "subcategory": "Canopy Bed Frame",
+    "style": [
+      "classic",
+      "rustic"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 499,
+    "currency": "USD",
+    "sizes": [
+      "Queen",
+      "King"
+    ],
+    "colors": [
+      "Grey",
+      "Navy",
+      "Sage",
+      "White"
+    ],
+    "rating": 4.3,
+    "inStock": false,
+    "description": "Canopy Bed Frame in the classic/rustic style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "beds",
+      "seed": 11
+    }
+  },
+  {
+    "id": "sample-modern-living-canopy-bed-frame-12",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Canopy Bed Frame - Sample Modern Living",
+    "category": "beds",
+    "subcategory": "Canopy Bed Frame",
+    "style": [
+      "classic",
+      "rustic"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 832,
+    "currency": "USD",
+    "sizes": [
+      "Queen",
+      "King"
+    ],
+    "colors": [
+      "Navy",
+      "Sage"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Canopy Bed Frame in the classic/rustic style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "beds",
+      "seed": 12
+    }
+  },
+  {
+    "id": "sample-value-furnishings-coffee-table-13",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Coffee Table - Sample Value Furnishings",
+    "category": "tables",
+    "subcategory": "Coffee Table",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 102,
+    "currency": "USD",
+    "sizes": [
+      "Small (36in)",
+      "Medium (48in)",
+      "Large (60in)"
+    ],
+    "colors": [
+      "Sage",
+      "White",
+      "Black"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Coffee Table in the modern/minimalist style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "tables",
+      "seed": 13
+    }
+  },
+  {
+    "id": "sample-home-co-coffee-table-14",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Coffee Table - Sample Home Co.",
+    "category": "tables",
+    "subcategory": "Coffee Table",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 151,
+    "currency": "USD",
+    "sizes": [
+      "Small (36in)",
+      "Medium (48in)",
+      "Large (60in)"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Walnut",
+      "Oak"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Coffee Table in the modern/minimalist style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "tables",
+      "seed": 14
+    }
+  },
+  {
+    "id": "sample-modern-living-coffee-table-15",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Coffee Table - Sample Modern Living",
+    "category": "tables",
+    "subcategory": "Coffee Table",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 206,
+    "currency": "USD",
+    "sizes": [
+      "Small (36in)",
+      "Medium (48in)",
+      "Large (60in)"
+    ],
+    "colors": [
+      "Black",
+      "Walnut"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Coffee Table in the modern/minimalist style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "tables",
+      "seed": 15
+    }
+  },
+  {
+    "id": "sample-value-furnishings-dining-table-16",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Dining Table - Sample Value Furnishings",
+    "category": "tables",
+    "subcategory": "Dining Table",
+    "style": [
+      "classic",
+      "rustic"
+    ],
+    "roomTypes": [
+      "dining-room"
+    ],
+    "price": 282,
+    "currency": "USD",
+    "sizes": [
+      "4-Seat",
+      "6-Seat",
+      "8-Seat"
+    ],
+    "colors": [
+      "Walnut",
+      "Oak",
+      "Grey"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Dining Table in the classic/rustic style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "tables",
+      "seed": 16
+    }
+  },
+  {
+    "id": "sample-home-co-dining-table-17",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Dining Table - Sample Home Co.",
+    "category": "tables",
+    "subcategory": "Dining Table",
+    "style": [
+      "classic",
+      "rustic"
+    ],
+    "roomTypes": [
+      "dining-room"
+    ],
+    "price": 420,
+    "currency": "USD",
+    "sizes": [
+      "4-Seat",
+      "6-Seat",
+      "8-Seat"
+    ],
+    "colors": [
+      "Oak",
+      "Grey",
+      "Navy",
+      "Sage"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Dining Table in the classic/rustic style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "tables",
+      "seed": 17
+    }
+  },
+  {
+    "id": "sample-modern-living-dining-table-18",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Dining Table - Sample Modern Living",
+    "category": "tables",
+    "subcategory": "Dining Table",
+    "style": [
+      "classic",
+      "rustic"
+    ],
+    "roomTypes": [
+      "dining-room"
+    ],
+    "price": 699,
+    "currency": "USD",
+    "sizes": [
+      "4-Seat",
+      "6-Seat",
+      "8-Seat"
+    ],
+    "colors": [
+      "Grey",
+      "Navy"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Dining Table in the classic/rustic style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "tables",
+      "seed": 18
+    }
+  },
+  {
+    "id": "sample-value-furnishings-side-table-19",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Side Table - Sample Value Furnishings",
+    "category": "tables",
+    "subcategory": "Side Table",
+    "style": [
+      "modern",
+      "coastal"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom"
+    ],
+    "price": 49,
+    "currency": "USD",
+    "sizes": [
+      "Small (18in)",
+      "Medium (22in)"
+    ],
+    "colors": [
+      "Navy",
+      "Sage",
+      "White"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Side Table in the modern/coastal style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "tables",
+      "seed": 19
+    }
+  },
+  {
+    "id": "sample-home-co-side-table-20",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Side Table - Sample Home Co.",
+    "category": "tables",
+    "subcategory": "Side Table",
+    "style": [
+      "modern",
+      "coastal"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom"
+    ],
+    "price": 60,
+    "currency": "USD",
+    "sizes": [
+      "Small (18in)",
+      "Medium (22in)"
+    ],
+    "colors": [
+      "Sage",
+      "White",
+      "Black",
+      "Walnut"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Side Table in the modern/coastal style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "tables",
+      "seed": 20
+    }
+  },
+  {
+    "id": "sample-modern-living-side-table-21",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Side Table - Sample Modern Living",
+    "category": "tables",
+    "subcategory": "Side Table",
+    "style": [
+      "modern",
+      "coastal"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom"
+    ],
+    "price": 100,
+    "currency": "USD",
+    "sizes": [
+      "Small (18in)",
+      "Medium (22in)"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Side Table in the modern/coastal style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "tables",
+      "seed": 21
+    }
+  },
+  {
+    "id": "sample-value-furnishings-console-table-22",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Console Table - Sample Value Furnishings",
+    "category": "tables",
+    "subcategory": "Console Table",
+    "style": [
+      "industrial",
+      "modern"
+    ],
+    "roomTypes": [
+      "entryway",
+      "living-room"
+    ],
+    "price": 126,
+    "currency": "USD",
+    "sizes": [
+      "Standard (48in)",
+      "Long (60in)"
+    ],
+    "colors": [
+      "Black",
+      "Walnut",
+      "Oak"
+    ],
+    "rating": 3.6,
+    "inStock": false,
+    "description": "Console Table in the industrial/modern style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "tables",
+      "seed": 22
+    }
+  },
+  {
+    "id": "sample-home-co-console-table-23",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Console Table - Sample Home Co.",
+    "category": "tables",
+    "subcategory": "Console Table",
+    "style": [
+      "industrial",
+      "modern"
+    ],
+    "roomTypes": [
+      "entryway",
+      "living-room"
+    ],
+    "price": 187,
+    "currency": "USD",
+    "sizes": [
+      "Standard (48in)",
+      "Long (60in)"
+    ],
+    "colors": [
+      "Walnut",
+      "Oak",
+      "Grey",
+      "Navy"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Console Table in the industrial/modern style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "tables",
+      "seed": 23
+    }
+  },
+  {
+    "id": "sample-modern-living-console-table-24",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Console Table - Sample Modern Living",
+    "category": "tables",
+    "subcategory": "Console Table",
+    "style": [
+      "industrial",
+      "modern"
+    ],
+    "roomTypes": [
+      "entryway",
+      "living-room"
+    ],
+    "price": 311,
+    "currency": "USD",
+    "sizes": [
+      "Standard (48in)",
+      "Long (60in)"
+    ],
+    "colors": [
+      "Oak",
+      "Grey"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Console Table in the industrial/modern style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "tables",
+      "seed": 24
+    }
+  },
+  {
+    "id": "sample-value-furnishings-nightstand-25",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Nightstand - Sample Value Furnishings",
+    "category": "tables",
+    "subcategory": "Nightstand",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 58,
+    "currency": "USD",
+    "sizes": [
+      "Single Drawer",
+      "Double Drawer"
+    ],
+    "colors": [
+      "Grey",
+      "Navy",
+      "Sage"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Nightstand in the modern/minimalist style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "tables",
+      "seed": 25
+    }
+  },
+  {
+    "id": "sample-home-co-nightstand-26",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Nightstand - Sample Home Co.",
+    "category": "tables",
+    "subcategory": "Nightstand",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 86,
+    "currency": "USD",
+    "sizes": [
+      "Single Drawer",
+      "Double Drawer"
+    ],
+    "colors": [
+      "Navy",
+      "Sage",
+      "White",
+      "Black"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Nightstand in the modern/minimalist style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "tables",
+      "seed": 26
+    }
+  },
+  {
+    "id": "sample-modern-living-nightstand-27",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Nightstand - Sample Modern Living",
+    "category": "tables",
+    "subcategory": "Nightstand",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 144,
+    "currency": "USD",
+    "sizes": [
+      "Single Drawer",
+      "Double Drawer"
+    ],
+    "colors": [
+      "Sage",
+      "White"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Nightstand in the modern/minimalist style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "tables",
+      "seed": 27
+    }
+  },
+  {
+    "id": "sample-value-furnishings-wall-mirror-28",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Wall Mirror - Sample Value Furnishings",
+    "category": "mirrors",
+    "subcategory": "Wall Mirror",
+    "style": [
+      "modern",
+      "classic"
+    ],
+    "roomTypes": [
+      "living-room",
+      "entryway",
+      "bathroom"
+    ],
+    "price": 55,
+    "currency": "USD",
+    "sizes": [
+      "Small (20in)",
+      "Medium (30in)",
+      "Large (40in)"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Walnut"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Wall Mirror in the modern/classic style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "mirrors",
+      "seed": 28
+    }
+  },
+  {
+    "id": "sample-home-co-wall-mirror-29",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Wall Mirror - Sample Home Co.",
+    "category": "mirrors",
+    "subcategory": "Wall Mirror",
+    "style": [
+      "modern",
+      "classic"
+    ],
+    "roomTypes": [
+      "living-room",
+      "entryway",
+      "bathroom"
+    ],
+    "price": 81,
+    "currency": "USD",
+    "sizes": [
+      "Small (20in)",
+      "Medium (30in)",
+      "Large (40in)"
+    ],
+    "colors": [
+      "Black",
+      "Walnut",
+      "Oak",
+      "Grey"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Wall Mirror in the modern/classic style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "mirrors",
+      "seed": 29
+    }
+  },
+  {
+    "id": "sample-modern-living-wall-mirror-30",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Wall Mirror - Sample Modern Living",
+    "category": "mirrors",
+    "subcategory": "Wall Mirror",
+    "style": [
+      "modern",
+      "classic"
+    ],
+    "roomTypes": [
+      "living-room",
+      "entryway",
+      "bathroom"
+    ],
+    "price": 110,
+    "currency": "USD",
+    "sizes": [
+      "Small (20in)",
+      "Medium (30in)",
+      "Large (40in)"
+    ],
+    "colors": [
+      "Walnut",
+      "Oak"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Wall Mirror in the modern/classic style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "mirrors",
+      "seed": 30
+    }
+  },
+  {
+    "id": "sample-value-furnishings-full-length-mirror-31",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Full-Length Mirror - Sample Value Furnishings",
+    "category": "mirrors",
+    "subcategory": "Full-Length Mirror",
+    "style": [
+      "minimalist",
+      "modern"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 74,
+    "currency": "USD",
+    "sizes": [
+      "Standard (63in)",
+      "Tall (71in)"
+    ],
+    "colors": [
+      "Oak",
+      "Grey",
+      "Navy"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Full-Length Mirror in the minimalist/modern style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "mirrors",
+      "seed": 31
+    }
+  },
+  {
+    "id": "sample-home-co-full-length-mirror-32",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Full-Length Mirror - Sample Home Co.",
+    "category": "mirrors",
+    "subcategory": "Full-Length Mirror",
+    "style": [
+      "minimalist",
+      "modern"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 110,
+    "currency": "USD",
+    "sizes": [
+      "Standard (63in)",
+      "Tall (71in)"
+    ],
+    "colors": [
+      "Grey",
+      "Navy",
+      "Sage",
+      "White"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Full-Length Mirror in the minimalist/modern style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "mirrors",
+      "seed": 32
+    }
+  },
+  {
+    "id": "sample-modern-living-full-length-mirror-33",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Full-Length Mirror - Sample Modern Living",
+    "category": "mirrors",
+    "subcategory": "Full-Length Mirror",
+    "style": [
+      "minimalist",
+      "modern"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 183,
+    "currency": "USD",
+    "sizes": [
+      "Standard (63in)",
+      "Tall (71in)"
+    ],
+    "colors": [
+      "Navy",
+      "Sage"
+    ],
+    "rating": 4.3,
+    "inStock": false,
+    "description": "Full-Length Mirror in the minimalist/modern style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "mirrors",
+      "seed": 33
+    }
+  },
+  {
+    "id": "sample-value-furnishings-vanity-mirror-34",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Vanity Mirror - Sample Value Furnishings",
+    "category": "mirrors",
+    "subcategory": "Vanity Mirror",
+    "style": [
+      "classic",
+      "coastal"
+    ],
+    "roomTypes": [
+      "bedroom",
+      "bathroom"
+    ],
+    "price": 72,
+    "currency": "USD",
+    "sizes": [
+      "Tabletop",
+      "Wall-Mounted"
+    ],
+    "colors": [
+      "Sage",
+      "White",
+      "Black"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Vanity Mirror in the classic/coastal style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "mirrors",
+      "seed": 34
+    }
+  },
+  {
+    "id": "sample-home-co-vanity-mirror-35",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Vanity Mirror - Sample Home Co.",
+    "category": "mirrors",
+    "subcategory": "Vanity Mirror",
+    "style": [
+      "classic",
+      "coastal"
+    ],
+    "roomTypes": [
+      "bedroom",
+      "bathroom"
+    ],
+    "price": 87,
+    "currency": "USD",
+    "sizes": [
+      "Tabletop",
+      "Wall-Mounted"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Walnut",
+      "Oak"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Vanity Mirror in the classic/coastal style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "mirrors",
+      "seed": 35
+    }
+  },
+  {
+    "id": "sample-modern-living-vanity-mirror-36",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Vanity Mirror - Sample Modern Living",
+    "category": "mirrors",
+    "subcategory": "Vanity Mirror",
+    "style": [
+      "classic",
+      "coastal"
+    ],
+    "roomTypes": [
+      "bedroom",
+      "bathroom"
+    ],
+    "price": 146,
+    "currency": "USD",
+    "sizes": [
+      "Tabletop",
+      "Wall-Mounted"
+    ],
+    "colors": [
+      "Black",
+      "Walnut"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Vanity Mirror in the classic/coastal style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "mirrors",
+      "seed": 36
+    }
+  },
+  {
+    "id": "sample-value-furnishings-floor-lamp-37",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Floor Lamp - Sample Value Furnishings",
+    "category": "lamps",
+    "subcategory": "Floor Lamp",
+    "style": [
+      "modern",
+      "industrial"
+    ],
+    "roomTypes": [
+      "living-room",
+      "office",
+      "bedroom"
+    ],
+    "price": 59,
+    "currency": "USD",
+    "sizes": [
+      "Standard (58in)",
+      "Tall (65in)"
+    ],
+    "colors": [
+      "Walnut",
+      "Oak",
+      "Grey"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Floor Lamp in the modern/industrial style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "lamps",
+      "seed": 37
+    }
+  },
+  {
+    "id": "sample-home-co-floor-lamp-38",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Floor Lamp - Sample Home Co.",
+    "category": "lamps",
+    "subcategory": "Floor Lamp",
+    "style": [
+      "modern",
+      "industrial"
+    ],
+    "roomTypes": [
+      "living-room",
+      "office",
+      "bedroom"
+    ],
+    "price": 88,
+    "currency": "USD",
+    "sizes": [
+      "Standard (58in)",
+      "Tall (65in)"
+    ],
+    "colors": [
+      "Oak",
+      "Grey",
+      "Navy",
+      "Sage"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Floor Lamp in the modern/industrial style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "lamps",
+      "seed": 38
+    }
+  },
+  {
+    "id": "sample-modern-living-floor-lamp-39",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Floor Lamp - Sample Modern Living",
+    "category": "lamps",
+    "subcategory": "Floor Lamp",
+    "style": [
+      "modern",
+      "industrial"
+    ],
+    "roomTypes": [
+      "living-room",
+      "office",
+      "bedroom"
+    ],
+    "price": 147,
+    "currency": "USD",
+    "sizes": [
+      "Standard (58in)",
+      "Tall (65in)"
+    ],
+    "colors": [
+      "Grey",
+      "Navy"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Floor Lamp in the modern/industrial style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "lamps",
+      "seed": 39
+    }
+  },
+  {
+    "id": "sample-value-furnishings-table-lamp-40",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Table Lamp - Sample Value Furnishings",
+    "category": "lamps",
+    "subcategory": "Table Lamp",
+    "style": [
+      "classic",
+      "coastal"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom",
+      "office"
+    ],
+    "price": 29,
+    "currency": "USD",
+    "sizes": [
+      "Small (14in)",
+      "Medium (20in)"
+    ],
+    "colors": [
+      "Navy",
+      "Sage",
+      "White"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Table Lamp in the classic/coastal style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "lamps",
+      "seed": 40
+    }
+  },
+  {
+    "id": "sample-home-co-table-lamp-41",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Table Lamp - Sample Home Co.",
+    "category": "lamps",
+    "subcategory": "Table Lamp",
+    "style": [
+      "classic",
+      "coastal"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom",
+      "office"
+    ],
+    "price": 43,
+    "currency": "USD",
+    "sizes": [
+      "Small (14in)",
+      "Medium (20in)"
+    ],
+    "colors": [
+      "Sage",
+      "White",
+      "Black",
+      "Walnut"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Table Lamp in the classic/coastal style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "lamps",
+      "seed": 41
+    }
+  },
+  {
+    "id": "sample-modern-living-table-lamp-42",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Table Lamp - Sample Modern Living",
+    "category": "lamps",
+    "subcategory": "Table Lamp",
+    "style": [
+      "classic",
+      "coastal"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom",
+      "office"
+    ],
+    "price": 72,
+    "currency": "USD",
+    "sizes": [
+      "Small (14in)",
+      "Medium (20in)"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Table Lamp in the classic/coastal style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "lamps",
+      "seed": 42
+    }
+  },
+  {
+    "id": "sample-value-furnishings-pendant-lamp-43",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Pendant Lamp - Sample Value Furnishings",
+    "category": "lamps",
+    "subcategory": "Pendant Lamp",
+    "style": [
+      "modern",
+      "industrial"
+    ],
+    "roomTypes": [
+      "dining-room",
+      "living-room"
+    ],
+    "price": 47,
+    "currency": "USD",
+    "sizes": [
+      "Single",
+      "Cluster (3-Light)"
+    ],
+    "colors": [
+      "Black",
+      "Walnut",
+      "Oak"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Pendant Lamp in the modern/industrial style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "lamps",
+      "seed": 43
+    }
+  },
+  {
+    "id": "sample-home-co-pendant-lamp-44",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Pendant Lamp - Sample Home Co.",
+    "category": "lamps",
+    "subcategory": "Pendant Lamp",
+    "style": [
+      "modern",
+      "industrial"
+    ],
+    "roomTypes": [
+      "dining-room",
+      "living-room"
+    ],
+    "price": 70,
+    "currency": "USD",
+    "sizes": [
+      "Single",
+      "Cluster (3-Light)"
+    ],
+    "colors": [
+      "Walnut",
+      "Oak",
+      "Grey",
+      "Navy"
+    ],
+    "rating": 3.6,
+    "inStock": false,
+    "description": "Pendant Lamp in the modern/industrial style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "lamps",
+      "seed": 44
+    }
+  },
+  {
+    "id": "sample-modern-living-pendant-lamp-45",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Pendant Lamp - Sample Modern Living",
+    "category": "lamps",
+    "subcategory": "Pendant Lamp",
+    "style": [
+      "modern",
+      "industrial"
+    ],
+    "roomTypes": [
+      "dining-room",
+      "living-room"
+    ],
+    "price": 96,
+    "currency": "USD",
+    "sizes": [
+      "Single",
+      "Cluster (3-Light)"
+    ],
+    "colors": [
+      "Oak",
+      "Grey"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Pendant Lamp in the modern/industrial style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "lamps",
+      "seed": 45
+    }
+  },
+  {
+    "id": "sample-value-furnishings-storage-cabinet-46",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Storage Cabinet - Sample Value Furnishings",
+    "category": "cabinets",
+    "subcategory": "Storage Cabinet",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "living-room",
+      "office"
+    ],
+    "price": 141,
+    "currency": "USD",
+    "sizes": [
+      "Small (2-Door)",
+      "Large (3-Door)"
+    ],
+    "colors": [
+      "Grey",
+      "Navy",
+      "Sage"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Storage Cabinet in the modern/minimalist style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "cabinets",
+      "seed": 46
+    }
+  },
+  {
+    "id": "sample-home-co-storage-cabinet-47",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Storage Cabinet - Sample Home Co.",
+    "category": "cabinets",
+    "subcategory": "Storage Cabinet",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "living-room",
+      "office"
+    ],
+    "price": 210,
+    "currency": "USD",
+    "sizes": [
+      "Small (2-Door)",
+      "Large (3-Door)"
+    ],
+    "colors": [
+      "Navy",
+      "Sage",
+      "White",
+      "Black"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Storage Cabinet in the modern/minimalist style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "cabinets",
+      "seed": 47
+    }
+  },
+  {
+    "id": "sample-modern-living-storage-cabinet-48",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Storage Cabinet - Sample Modern Living",
+    "category": "cabinets",
+    "subcategory": "Storage Cabinet",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "living-room",
+      "office"
+    ],
+    "price": 349,
+    "currency": "USD",
+    "sizes": [
+      "Small (2-Door)",
+      "Large (3-Door)"
+    ],
+    "colors": [
+      "Sage",
+      "White"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Storage Cabinet in the modern/minimalist style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "cabinets",
+      "seed": 48
+    }
+  },
+  {
+    "id": "sample-value-furnishings-sideboard-49",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Sideboard - Sample Value Furnishings",
+    "category": "cabinets",
+    "subcategory": "Sideboard",
+    "style": [
+      "classic",
+      "rustic"
+    ],
+    "roomTypes": [
+      "dining-room",
+      "living-room"
+    ],
+    "price": 257,
+    "currency": "USD",
+    "sizes": [
+      "Standard (55in)",
+      "Long (70in)"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Walnut"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Sideboard in the classic/rustic style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "cabinets",
+      "seed": 49
+    }
+  },
+  {
+    "id": "sample-home-co-sideboard-50",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Sideboard - Sample Home Co.",
+    "category": "cabinets",
+    "subcategory": "Sideboard",
+    "style": [
+      "classic",
+      "rustic"
+    ],
+    "roomTypes": [
+      "dining-room",
+      "living-room"
+    ],
+    "price": 313,
+    "currency": "USD",
+    "sizes": [
+      "Standard (55in)",
+      "Long (70in)"
+    ],
+    "colors": [
+      "Black",
+      "Walnut",
+      "Oak",
+      "Grey"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Sideboard in the classic/rustic style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "cabinets",
+      "seed": 50
+    }
+  },
+  {
+    "id": "sample-modern-living-sideboard-51",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Sideboard - Sample Modern Living",
+    "category": "cabinets",
+    "subcategory": "Sideboard",
+    "style": [
+      "classic",
+      "rustic"
+    ],
+    "roomTypes": [
+      "dining-room",
+      "living-room"
+    ],
+    "price": 522,
+    "currency": "USD",
+    "sizes": [
+      "Standard (55in)",
+      "Long (70in)"
+    ],
+    "colors": [
+      "Walnut",
+      "Oak"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Sideboard in the classic/rustic style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "cabinets",
+      "seed": 51
+    }
+  },
+  {
+    "id": "sample-value-furnishings-tv-cabinet-52",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "TV Cabinet - Sample Value Furnishings",
+    "category": "cabinets",
+    "subcategory": "TV Cabinet",
+    "style": [
+      "modern",
+      "industrial"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 182,
+    "currency": "USD",
+    "sizes": [
+      "Compact (48in)",
+      "Wide (65in)"
+    ],
+    "colors": [
+      "Oak",
+      "Grey",
+      "Navy"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "TV Cabinet in the modern/industrial style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "cabinets",
+      "seed": 52
+    }
+  },
+  {
+    "id": "sample-home-co-tv-cabinet-53",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "TV Cabinet - Sample Home Co.",
+    "category": "cabinets",
+    "subcategory": "TV Cabinet",
+    "style": [
+      "modern",
+      "industrial"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 270,
+    "currency": "USD",
+    "sizes": [
+      "Compact (48in)",
+      "Wide (65in)"
+    ],
+    "colors": [
+      "Grey",
+      "Navy",
+      "Sage",
+      "White"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "TV Cabinet in the modern/industrial style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "cabinets",
+      "seed": 53
+    }
+  },
+  {
+    "id": "sample-modern-living-tv-cabinet-54",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "TV Cabinet - Sample Modern Living",
+    "category": "cabinets",
+    "subcategory": "TV Cabinet",
+    "style": [
+      "modern",
+      "industrial"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 449,
+    "currency": "USD",
+    "sizes": [
+      "Compact (48in)",
+      "Wide (65in)"
+    ],
+    "colors": [
+      "Navy",
+      "Sage"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "TV Cabinet in the modern/industrial style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "cabinets",
+      "seed": 54
+    }
+  },
+  {
+    "id": "sample-value-furnishings-wardrobe-55",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Wardrobe - Sample Value Furnishings",
+    "category": "cabinets",
+    "subcategory": "Wardrobe",
+    "style": [
+      "classic",
+      "modern"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 245,
+    "currency": "USD",
+    "sizes": [
+      "2-Door",
+      "3-Door"
+    ],
+    "colors": [
+      "Sage",
+      "White",
+      "Black"
+    ],
+    "rating": 4.3,
+    "inStock": false,
+    "description": "Wardrobe in the classic/modern style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "cabinets",
+      "seed": 55
+    }
+  },
+  {
+    "id": "sample-home-co-wardrobe-56",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Wardrobe - Sample Home Co.",
+    "category": "cabinets",
+    "subcategory": "Wardrobe",
+    "style": [
+      "classic",
+      "modern"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 365,
+    "currency": "USD",
+    "sizes": [
+      "2-Door",
+      "3-Door"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Walnut",
+      "Oak"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Wardrobe in the classic/modern style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "cabinets",
+      "seed": 56
+    }
+  },
+  {
+    "id": "sample-modern-living-wardrobe-57",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Wardrobe - Sample Modern Living",
+    "category": "cabinets",
+    "subcategory": "Wardrobe",
+    "style": [
+      "classic",
+      "modern"
+    ],
+    "roomTypes": [
+      "bedroom"
+    ],
+    "price": 608,
+    "currency": "USD",
+    "sizes": [
+      "2-Door",
+      "3-Door"
+    ],
+    "colors": [
+      "Black",
+      "Walnut"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Wardrobe in the classic/modern style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "cabinets",
+      "seed": 57
+    }
+  },
+  {
+    "id": "sample-value-furnishings-sofa-58",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Sofa - Sample Value Furnishings",
+    "category": "furniture",
+    "subcategory": "Sofa",
+    "style": [
+      "modern",
+      "coastal"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 451,
+    "currency": "USD",
+    "sizes": [
+      "Loveseat (2-Seat)",
+      "Standard (3-Seat)",
+      "Sectional"
+    ],
+    "colors": [
+      "Walnut",
+      "Oak",
+      "Grey"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Sofa in the modern/coastal style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 58
+    }
+  },
+  {
+    "id": "sample-home-co-sofa-59",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Sofa - Sample Home Co.",
+    "category": "furniture",
+    "subcategory": "Sofa",
+    "style": [
+      "modern",
+      "coastal"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 670,
+    "currency": "USD",
+    "sizes": [
+      "Loveseat (2-Seat)",
+      "Standard (3-Seat)",
+      "Sectional"
+    ],
+    "colors": [
+      "Oak",
+      "Grey",
+      "Navy",
+      "Sage"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Sofa in the modern/coastal style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 59
+    }
+  },
+  {
+    "id": "sample-modern-living-sofa-60",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Sofa - Sample Modern Living",
+    "category": "furniture",
+    "subcategory": "Sofa",
+    "style": [
+      "modern",
+      "coastal"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 913,
+    "currency": "USD",
+    "sizes": [
+      "Loveseat (2-Seat)",
+      "Standard (3-Seat)",
+      "Sectional"
+    ],
+    "colors": [
+      "Grey",
+      "Navy"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Sofa in the modern/coastal style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 60
+    }
+  },
+  {
+    "id": "sample-value-furnishings-armchair-61",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Armchair - Sample Value Furnishings",
+    "category": "furniture",
+    "subcategory": "Armchair",
+    "style": [
+      "classic",
+      "modern"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom"
+    ],
+    "price": 175,
+    "currency": "USD",
+    "sizes": [
+      "Standard",
+      "Oversized"
+    ],
+    "colors": [
+      "Navy",
+      "Sage",
+      "White"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Armchair in the classic/modern style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 61
+    }
+  },
+  {
+    "id": "sample-home-co-armchair-62",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Armchair - Sample Home Co.",
+    "category": "furniture",
+    "subcategory": "Armchair",
+    "style": [
+      "classic",
+      "modern"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom"
+    ],
+    "price": 260,
+    "currency": "USD",
+    "sizes": [
+      "Standard",
+      "Oversized"
+    ],
+    "colors": [
+      "Sage",
+      "White",
+      "Black",
+      "Walnut"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Armchair in the classic/modern style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 62
+    }
+  },
+  {
+    "id": "sample-modern-living-armchair-63",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Armchair - Sample Modern Living",
+    "category": "furniture",
+    "subcategory": "Armchair",
+    "style": [
+      "classic",
+      "modern"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom"
+    ],
+    "price": 433,
+    "currency": "USD",
+    "sizes": [
+      "Standard",
+      "Oversized"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Armchair in the classic/modern style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 63
+    }
+  },
+  {
+    "id": "sample-value-furnishings-bookshelf-64",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Bookshelf - Sample Value Furnishings",
+    "category": "furniture",
+    "subcategory": "Bookshelf",
+    "style": [
+      "industrial",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "office",
+      "living-room"
+    ],
+    "price": 113,
+    "currency": "USD",
+    "sizes": [
+      "Short (4-Shelf)",
+      "Tall (6-Shelf)"
+    ],
+    "colors": [
+      "Black",
+      "Walnut",
+      "Oak"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Bookshelf in the industrial/minimalist style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 64
+    }
+  },
+  {
+    "id": "sample-home-co-bookshelf-65",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Bookshelf - Sample Home Co.",
+    "category": "furniture",
+    "subcategory": "Bookshelf",
+    "style": [
+      "industrial",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "office",
+      "living-room"
+    ],
+    "price": 138,
+    "currency": "USD",
+    "sizes": [
+      "Short (4-Shelf)",
+      "Tall (6-Shelf)"
+    ],
+    "colors": [
+      "Walnut",
+      "Oak",
+      "Grey",
+      "Navy"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Bookshelf in the industrial/minimalist style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 65
+    }
+  },
+  {
+    "id": "sample-modern-living-bookshelf-66",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Bookshelf - Sample Modern Living",
+    "category": "furniture",
+    "subcategory": "Bookshelf",
+    "style": [
+      "industrial",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "office",
+      "living-room"
+    ],
+    "price": 230,
+    "currency": "USD",
+    "sizes": [
+      "Short (4-Shelf)",
+      "Tall (6-Shelf)"
+    ],
+    "colors": [
+      "Oak",
+      "Grey"
+    ],
+    "rating": 3.6,
+    "inStock": false,
+    "description": "Bookshelf in the industrial/minimalist style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 66
+    }
+  },
+  {
+    "id": "sample-value-furnishings-ottoman-67",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Ottoman - Sample Value Furnishings",
+    "category": "furniture",
+    "subcategory": "Ottoman",
+    "style": [
+      "coastal",
+      "modern"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 67,
+    "currency": "USD",
+    "sizes": [
+      "Round",
+      "Square",
+      "Storage"
+    ],
+    "colors": [
+      "Grey",
+      "Navy",
+      "Sage"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Ottoman in the coastal/modern style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 67
+    }
+  },
+  {
+    "id": "sample-home-co-ottoman-68",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Ottoman - Sample Home Co.",
+    "category": "furniture",
+    "subcategory": "Ottoman",
+    "style": [
+      "coastal",
+      "modern"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 99,
+    "currency": "USD",
+    "sizes": [
+      "Round",
+      "Square",
+      "Storage"
+    ],
+    "colors": [
+      "Navy",
+      "Sage",
+      "White",
+      "Black"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Ottoman in the coastal/modern style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 68
+    }
+  },
+  {
+    "id": "sample-modern-living-ottoman-69",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Ottoman - Sample Modern Living",
+    "category": "furniture",
+    "subcategory": "Ottoman",
+    "style": [
+      "coastal",
+      "modern"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 164,
+    "currency": "USD",
+    "sizes": [
+      "Round",
+      "Square",
+      "Storage"
+    ],
+    "colors": [
+      "Sage",
+      "White"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Ottoman in the coastal/modern style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 69
+    }
+  },
+  {
+    "id": "sample-value-furnishings-dining-bench-70",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Dining Bench - Sample Value Furnishings",
+    "category": "furniture",
+    "subcategory": "Dining Bench",
+    "style": [
+      "rustic",
+      "industrial"
+    ],
+    "roomTypes": [
+      "dining-room",
+      "entryway"
+    ],
+    "price": 84,
+    "currency": "USD",
+    "sizes": [
+      "4ft",
+      "5ft"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Walnut"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Dining Bench in the rustic/industrial style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 70
+    }
+  },
+  {
+    "id": "sample-home-co-dining-bench-71",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Dining Bench - Sample Home Co.",
+    "category": "furniture",
+    "subcategory": "Dining Bench",
+    "style": [
+      "rustic",
+      "industrial"
+    ],
+    "roomTypes": [
+      "dining-room",
+      "entryway"
+    ],
+    "price": 125,
+    "currency": "USD",
+    "sizes": [
+      "4ft",
+      "5ft"
+    ],
+    "colors": [
+      "Black",
+      "Walnut",
+      "Oak",
+      "Grey"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Dining Bench in the rustic/industrial style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 71
+    }
+  },
+  {
+    "id": "sample-modern-living-dining-bench-72",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Dining Bench - Sample Modern Living",
+    "category": "furniture",
+    "subcategory": "Dining Bench",
+    "style": [
+      "rustic",
+      "industrial"
+    ],
+    "roomTypes": [
+      "dining-room",
+      "entryway"
+    ],
+    "price": 208,
+    "currency": "USD",
+    "sizes": [
+      "4ft",
+      "5ft"
+    ],
+    "colors": [
+      "Walnut",
+      "Oak"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Dining Bench in the rustic/industrial style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "furniture",
+      "seed": 72
+    }
+  },
+  {
+    "id": "sample-value-furnishings-tv-smart-73",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "TV (Smart) - Sample Value Furnishings",
+    "category": "electronics",
+    "subcategory": "TV (Smart)",
+    "style": [
+      "modern"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom"
+    ],
+    "price": 328,
+    "currency": "USD",
+    "sizes": [
+      "43in",
+      "55in",
+      "65in"
+    ],
+    "colors": [
+      "Oak",
+      "Grey",
+      "Navy"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "TV (Smart) in the modern style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "electronics",
+      "seed": 73
+    }
+  },
+  {
+    "id": "sample-home-co-tv-smart-74",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "TV (Smart) - Sample Home Co.",
+    "category": "electronics",
+    "subcategory": "TV (Smart)",
+    "style": [
+      "modern"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom"
+    ],
+    "price": 486,
+    "currency": "USD",
+    "sizes": [
+      "43in",
+      "55in",
+      "65in"
+    ],
+    "colors": [
+      "Grey",
+      "Navy",
+      "Sage",
+      "White"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "TV (Smart) in the modern style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "electronics",
+      "seed": 74
+    }
+  },
+  {
+    "id": "sample-modern-living-tv-smart-75",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "TV (Smart) - Sample Modern Living",
+    "category": "electronics",
+    "subcategory": "TV (Smart)",
+    "style": [
+      "modern"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom"
+    ],
+    "price": 662,
+    "currency": "USD",
+    "sizes": [
+      "43in",
+      "55in",
+      "65in"
+    ],
+    "colors": [
+      "Navy",
+      "Sage"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "TV (Smart) in the modern style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "electronics",
+      "seed": 75
+    }
+  },
+  {
+    "id": "sample-value-furnishings-soundbar-76",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Soundbar - Sample Value Furnishings",
+    "category": "electronics",
+    "subcategory": "Soundbar",
+    "style": [
+      "modern"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 87,
+    "currency": "USD",
+    "sizes": [
+      "Compact",
+      "Standard"
+    ],
+    "colors": [
+      "Sage",
+      "White",
+      "Black"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Soundbar in the modern style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "electronics",
+      "seed": 76
+    }
+  },
+  {
+    "id": "sample-home-co-soundbar-77",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Soundbar - Sample Home Co.",
+    "category": "electronics",
+    "subcategory": "Soundbar",
+    "style": [
+      "modern"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 130,
+    "currency": "USD",
+    "sizes": [
+      "Compact",
+      "Standard"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Walnut",
+      "Oak"
+    ],
+    "rating": 4.3,
+    "inStock": false,
+    "description": "Soundbar in the modern style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "electronics",
+      "seed": 77
+    }
+  },
+  {
+    "id": "sample-modern-living-soundbar-78",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Soundbar - Sample Modern Living",
+    "category": "electronics",
+    "subcategory": "Soundbar",
+    "style": [
+      "modern"
+    ],
+    "roomTypes": [
+      "living-room"
+    ],
+    "price": 216,
+    "currency": "USD",
+    "sizes": [
+      "Compact",
+      "Standard"
+    ],
+    "colors": [
+      "Black",
+      "Walnut"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Soundbar in the modern style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "electronics",
+      "seed": 78
+    }
+  },
+  {
+    "id": "sample-value-furnishings-smart-speaker-79",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Smart Speaker - Sample Value Furnishings",
+    "category": "electronics",
+    "subcategory": "Smart Speaker",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom",
+      "office"
+    ],
+    "price": 45,
+    "currency": "USD",
+    "sizes": [
+      "Compact",
+      "Standard"
+    ],
+    "colors": [
+      "Walnut",
+      "Oak",
+      "Grey"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Smart Speaker in the modern/minimalist style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "electronics",
+      "seed": 79
+    }
+  },
+  {
+    "id": "sample-home-co-smart-speaker-80",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Smart Speaker - Sample Home Co.",
+    "category": "electronics",
+    "subcategory": "Smart Speaker",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom",
+      "office"
+    ],
+    "price": 55,
+    "currency": "USD",
+    "sizes": [
+      "Compact",
+      "Standard"
+    ],
+    "colors": [
+      "Oak",
+      "Grey",
+      "Navy",
+      "Sage"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Smart Speaker in the modern/minimalist style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "electronics",
+      "seed": 80
+    }
+  },
+  {
+    "id": "sample-modern-living-smart-speaker-81",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Smart Speaker - Sample Modern Living",
+    "category": "electronics",
+    "subcategory": "Smart Speaker",
+    "style": [
+      "modern",
+      "minimalist"
+    ],
+    "roomTypes": [
+      "living-room",
+      "bedroom",
+      "office"
+    ],
+    "price": 92,
+    "currency": "USD",
+    "sizes": [
+      "Compact",
+      "Standard"
+    ],
+    "colors": [
+      "Grey",
+      "Navy"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Smart Speaker in the modern/minimalist style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "electronics",
+      "seed": 81
+    }
+  },
+  {
+    "id": "sample-value-furnishings-space-heater-82",
+    "store": "Sample Value Furnishings",
+    "storeTier": "budget",
+    "name": "Space Heater - Sample Value Furnishings",
+    "category": "electronics",
+    "subcategory": "Space Heater",
+    "style": [
+      "modern"
+    ],
+    "roomTypes": [
+      "bedroom",
+      "office",
+      "living-room"
+    ],
+    "price": 39,
+    "currency": "USD",
+    "sizes": [
+      "Compact",
+      "Standard"
+    ],
+    "colors": [
+      "Navy",
+      "Sage",
+      "White"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Space Heater in the modern style from Sample Value Furnishings (budget tier).",
+    "image": {
+      "category": "electronics",
+      "seed": 82
+    }
+  },
+  {
+    "id": "sample-home-co-space-heater-83",
+    "store": "Sample Home Co.",
+    "storeTier": "mid",
+    "name": "Space Heater - Sample Home Co.",
+    "category": "electronics",
+    "subcategory": "Space Heater",
+    "style": [
+      "modern"
+    ],
+    "roomTypes": [
+      "bedroom",
+      "office",
+      "living-room"
+    ],
+    "price": 57,
+    "currency": "USD",
+    "sizes": [
+      "Compact",
+      "Standard"
+    ],
+    "colors": [
+      "Sage",
+      "White",
+      "Black",
+      "Walnut"
+    ],
+    "rating": 4.3,
+    "inStock": true,
+    "description": "Space Heater in the modern style from Sample Home Co. (mid tier).",
+    "image": {
+      "category": "electronics",
+      "seed": 83
+    }
+  },
+  {
+    "id": "sample-modern-living-space-heater-84",
+    "store": "Sample Modern Living",
+    "storeTier": "premium",
+    "name": "Space Heater - Sample Modern Living",
+    "category": "electronics",
+    "subcategory": "Space Heater",
+    "style": [
+      "modern"
+    ],
+    "roomTypes": [
+      "bedroom",
+      "office",
+      "living-room"
+    ],
+    "price": 95,
+    "currency": "USD",
+    "sizes": [
+      "Compact",
+      "Standard"
+    ],
+    "colors": [
+      "White",
+      "Black"
+    ],
+    "rating": 3.6,
+    "inStock": true,
+    "description": "Space Heater in the modern style from Sample Modern Living (premium tier).",
+    "image": {
+      "category": "electronics",
+      "seed": 84
+    }
+  }
+]
