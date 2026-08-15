@@ -1,0 +1,9 @@
+name = "dcramere-home-design"
+account_id = "bc44eb98e6edc442fe2275c30450d097"
+compatibility_date = "2025-01-01"
+main = "cf-worker.js"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = false

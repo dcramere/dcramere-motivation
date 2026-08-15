@@ -8,12 +8,17 @@
   "scripts": {
     "start": "node server/index.js",
     "dev": "node server/index.js",
-    "import:csv": "node import/adapters/csv-feed-adapter.js"
+    "import:csv": "node import/adapters/csv-feed-adapter.js",
+    "build:static": "node scripts/sync-static-data.js",
+    "deploy": "npm run build:static && wrangler deploy"
   },
   "engines": {
     "node": ">=18"
   },
   "dependencies": {
     "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
   }
 }

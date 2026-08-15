@@ -16,10 +16,38 @@ npm install
 npm start        # http://localhost:4173
 ```
 
+## Deploying (Cloudflare Workers)
+
+The frontend works two ways: talking to the Express API above when one's
+running, or — with no backend at all — computing everything client-side
+(`public/js/local-engine.js` + `local-recommender.js`) against a static copy
+of the catalog at `public/data/products.json`. `public/js/api.js` tries the
+API first and falls back automatically, so the same `public/` folder can be
+deployed as plain static assets.
+
+`wrangler.toml` + `cf-worker.js` deploy it that way to Cloudflare Workers,
+mirroring how the repo root's app is deployed (same `account_id`, same
+assets-binding pattern, separate Worker name so it doesn't collide):
+
+```bash
+cd home-design-platform
+npm install
+npx wrangler login          # or set CLOUDFLARE_API_TOKEN
+npm run deploy               # syncs data/products.json -> public/data/, then wrangler deploy
+```
+
+This publishes to `https://dcramere-home-design.<your-workers-subdomain>.workers.dev`.
+No auth gate is applied (unlike the root app) — this is meant to be public.
+Whenever `data/products.json` changes (e.g. after running an importer),
+re-run `npm run deploy` (or just `npm run build:static`) so the static copy
+stays in sync before the next deploy.
+
 ## Architecture
 
 ```
 home-design-platform/
+├── wrangler.toml, cf-worker.js  Cloudflare Workers deploy config (static-assets only, no auth gate)
+├── scripts/sync-static-data.js  copies data/products.json -> public/data/products.json before deploy
 ├── data/products.json         canonical product catalog (generated/merged by importers)
 ├── import/                    pluggable multi-store data pipeline
 │   ├── schema.js               canonical Product schema + validator
@@ -36,12 +64,16 @@ home-design-platform/
 │   └── lib/recommender.js      the allocation/scoring algorithm
 └── public/                    frontend (no build step — plain HTML/CSS/JS)
     ├── index.html
+    ├── data/products.json      static copy of the catalog, used when there's no backend (see below)
     ├── css/styles.css
     └── js/
         ├── browse.js            catalog grid + filters (category, store, room, color, price, search)
         ├── recommend.js         budget/room recommender UI
         ├── planner.js           photo upload + drag/drop/resize room arranger + PNG export
         ├── placeholder-art.js   generates SVG "cutout" icons per category/color
+        ├── api.js               calls /api/*, falls back to local-engine.js if unavailable
+        ├── local-engine.js      browser port of the products API, reads public/data/products.json
+        ├── local-recommender.js browser port of server/lib/recommender.js
         └── app.js               tabs + product detail modal
 ```
 
