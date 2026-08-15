@@ -5,6 +5,8 @@ A central catalog + planning tool for furnishing a room: browse products
 multiple stores, get a budget-aware furniture recommendation for a room, and
 arrange picks on a photo of the actual space.
 
+**Live (sample data):** https://dcramere-home-design.dcramere.workers.dev
+
 This is a self-contained Node/Express + vanilla-JS app, separate from the
 rest of this repo (which hosts an unrelated paid app at the repo root).
 
@@ -36,7 +38,7 @@ npx wrangler login          # or set CLOUDFLARE_API_TOKEN
 npm run deploy               # syncs data/products.json -> public/data/, then wrangler deploy
 ```
 
-This publishes to `https://dcramere-home-design.<your-workers-subdomain>.workers.dev`.
+This publishes to `https://dcramere-home-design.dcramere.workers.dev`.
 No auth gate is applied (unlike the root app) — this is meant to be public.
 Whenever `data/products.json` changes (e.g. after running an importer),
 re-run `npm run deploy` (or just `npm run build:static`) so the static copy
